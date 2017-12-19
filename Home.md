@@ -13,5 +13,6 @@ This page will help you to start contributing to Checkstyle.
 - if you are not sure what issue you should take please consult an admin
 - as you start working on an issue please write "I am on it" comment, so that other people do not also take the same issue (you can be assigned to an issue by means of github only when you become a collaborator)
 - you can also finish abandoned PRs: https://github.com/checkstyle/checkstyle/pulls?q=is%3Aopen+is%3Apr+label%3Aabandoned
-4. When you are ready to make a pull request please follow PR guidelines here - https://github.com/checkstyle/checkstyle
-5. If you start a PR then please finish it.
+4. Please use issue number in a branch name.
+5. When you are ready to make a pull request please follow PR guidelines here - https://github.com/checkstyle/checkstyle
+6. If you start a PR then please finish it.
