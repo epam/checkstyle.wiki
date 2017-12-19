@@ -4,8 +4,9 @@ This page will help you to start contributing to Checkstyle.
 1. Make sure you have shared your github account with one of admins to get write access to EPAM's fork of Checkstyle (https://github.com/epam/checkstyle). 
 2. Please start with reading common guidelines:
 - http://checkstyle.sourceforge.net/contributing.html
-- don't miss http://checkstyle.sourceforge.net/beginning_development.html
-- this page helps to understand the core functionality http://checkstyle.sourceforge.net/writingchecks.html
+- http://checkstyle.sourceforge.net/beginning_development.html (use our fork https://github.com/epam/checkstyle instead of creating your own)
+- http://checkstyle.sourceforge.net/idea.html
+- http://checkstyle.sourceforge.net/writingchecks.html
 - other pages can also be useful, but are optional at the beginning
 3. Get yourself an issue to work on:
 - use this link https://github.com/checkstyle/checkstyle/issues?q=is%3Aopen+is%3Aissue+label%3Aapproved+no%3Aassignee , it shows all approved issues which has no assignee
