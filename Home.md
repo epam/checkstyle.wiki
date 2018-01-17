@@ -28,5 +28,4 @@ This page will help you to start contributing to Checkstyle.
 
         git checkout origin/master           # Switching to epam's master
         git checkout -b <issue_name>         # Creating new branch for the task
-        git pull --rebase upstream/master    # Updating upstream master
-        git merge upstream/master            # Merging upstream master into our new branch
+        git pull upstream master             # Updating upstream master and merging it into the current branch
