@@ -4,7 +4,12 @@ This page will help you to start contributing to Checkstyle.
 1. Make sure you have shared your github account with one of admins to get write access to EPAM's fork of Checkstyle (https://github.com/epam/checkstyle). 
 2. Please start with reading common guidelines:
 - http://checkstyle.sourceforge.net/contributing.html
-- http://checkstyle.sourceforge.net/beginning_development.html (use our fork https://github.com/epam/checkstyle instead of creating your own)
+- http://checkstyle.sourceforge.net/beginning_development.html
+- clone project to use fork **epam/checkstyle** as **origin** and **checkstyle/checkstyle** as **upstream** (for pull-requests):
+
+        git clone git@github.com:epam/checkstyle.git
+        git remote add upstream git@github.com:checkstyle/checkstyle.git
+
 - http://checkstyle.sourceforge.net/idea.html
 - http://checkstyle.sourceforge.net/writingchecks.html
 - other pages can also be useful, but are optional at the beginning
