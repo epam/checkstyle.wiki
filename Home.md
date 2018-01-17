@@ -22,3 +22,11 @@ This page will help you to start contributing to Checkstyle.
 4. Please use issue number in a branch name.
 5. When you are ready to make a pull request please follow PR guidelines here - https://github.com/checkstyle/checkstyle
 6. If you start a PR then please finish it.
+
+### Git commands
+1. Prepare branch:
+
+        git checkout origin/master           # Switching to epam's master
+        git checkout -b <issue_name>         # Creating new branch for the task
+        git pull --rebase upstream/master    # Updating upstream master
+        git merge upstream/master            # Merging upstream master into our new branch
